@@ -18,7 +18,7 @@
 - [node-fetch 2.6.9](https://www.npmjs.com/package/node-fetch)
 - [auth0 3.3.0](https://www.npmjs.com/package/auth0)
 
-# Typings:
+# Type Dependencies:
 
 - [@types/node 18.15.10](https://www.npmjs.com/package/@types/node)
 - [@types/chai 4.3.4](https://www.npmjs.com/package/@types/chai)
