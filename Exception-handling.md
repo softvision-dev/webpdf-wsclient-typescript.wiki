@@ -19,7 +19,7 @@ A _"ClientResultException"_ is a subtype of a ResultException that indicates som
 You can find those error codes described [here](https://github.com/softvision-dev/webpdf-wsclient-typescript/blob/master/src/main/typescript/exception/WsclientError.ts).
 
 ### ServerResultException
-A _"ServerResultException"_ describes a fail state of the webPDF server itself. The server encountered some error, while executing your request. You can find those error codes described [here](https://portal.webpdf.de/webPDF/help/doc/en/appendix/error_codes.html).
+A _"ServerResultException"_ describes a fail state of the webPDF server itself. The server encountered some error, while executing your request. You can find those error codes described [here](https://docs.webpdf.de/docs/appendix/error-codes).
 
 ### AuthResultException
 wsclient 9.0.0 introduced the ability to use custom TokenProviders for [OAuth2](https://github.com/softvision-dev/webpdf-wsclient-typescript/wiki/OAuth2) authorization. You have to provide some implementation of such an [OAuth2Provider](https://github.com/softvision-dev/webpdf-wsclient-typescript/blob/master/src/main/typescript/session/auth/OAuth2Provider.ts) and in doing so, you may encounter and rethrow any number of custom Exceptions.\
