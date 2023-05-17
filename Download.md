@@ -2,8 +2,8 @@ To download and use the library in your project, you currently have the followin
 
 ## yarn
 Add as dependency to your project.
-`yarn add @softvision/webpdf-wsclient-typescript`
+```yarn add @softvision/webpdf-wsclient-typescript```
 
 ## npm
 Add as dependency to your project.
-`npm install @softvision/webpdf-wsclient-typescript --save`
+```npm install @softvision/webpdf-wsclient-typescript --save```
