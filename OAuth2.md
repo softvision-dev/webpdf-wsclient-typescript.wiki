@@ -11,7 +11,7 @@ Simplified the following examples both implement the wsclient interface [OAuth2P
 SessionFactory.createInstance(sessionContext, authProvider)
 ```
 
-### Azure AD - using the [@azure/msal-node](https://www.npmjs.com/package/@azure/msal-node) library
+## Azure AD - using the [@azure/msal-node](https://www.npmjs.com/package/@azure/msal-node) library
 
 ### Provider implementation
 ```typescript
