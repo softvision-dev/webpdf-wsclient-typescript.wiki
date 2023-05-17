@@ -10,7 +10,7 @@ This library is build with the [IntelliJ IDEA IDE](https://www.jetbrains.com/ide
 ### yarn
 This project uses [yarn](https://yarnpkg.com) as it's build management tool. 
 
-To install all necessary dependcies, you can run:
+To install all necessary dependencies, you can run:
 
 `yarn install`
 
