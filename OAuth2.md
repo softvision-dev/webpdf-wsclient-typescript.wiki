@@ -31,6 +31,7 @@ export class AzureProvider implements OAuth2Provider {
    }
 
    public async provide(session: Session): Promise<OAuth2Token> {
+      // return access token if already requested
       if (typeof this.token !== "undefined") {
          return this.token;
       }
