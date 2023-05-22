@@ -21,6 +21,6 @@ A UserAuthProvider will automatically use the provided authentication data, to l
 You might also want to set a skew time for the token refreshing, to avoid expiry issues caused by transfer delays.
 ```typescript
 // Set the token refresh skew time in seconds.
-sessionContext: SessionContext = new SessionContext(WebServiceProtocol.REST,new URL("http://localhost:8080/webPDF/"));
+let sessionContext: SessionContext = new SessionContext(WebServiceProtocol.REST,new URL("http://localhost:8080/webPDF/"));
 sessionContext.setSkewTime(5);
 ```
