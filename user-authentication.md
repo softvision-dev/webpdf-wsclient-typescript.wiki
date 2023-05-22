@@ -11,6 +11,7 @@ authProvider: AuthProvider = new UserAuthProvider("User123", "password");
 try {
    let session: RestSession<RestDocument> = await SessionFactory.createInstance(sessionContext, authProvider);
    // ...
+   await session.close();
 } catch (ex: any) {
    // ...
 }
