@@ -45,6 +45,8 @@ try {
    // Download the result document to your local file system
    let downloadedFile: Buffer = await resultDocument!.downloadDocument();
    fs.writeFileSync("./result/converter_rest.pdf", downloadedFile);
+
+   await session.close();
 } catch (ResultException ex) {
    // Handle the exception as you see fit.
 }
