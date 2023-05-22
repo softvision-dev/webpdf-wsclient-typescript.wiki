@@ -84,4 +84,73 @@ let session: RestSession<RestDocument> = await SessionFactory.createInstance(
 );
 ```
 
+## Auth0 - using the [auth0](https://www.npmjs.com/package/auth0) library
+
+### Provider implementation
+// An implementation of "OAuth2Provider" is used to provide an access token
+```typescript
+export class Auth0Provider implements OAuth2Provider {
+   private token?: OAuth2Token;
+   private readonly authority: string;
+   private readonly clientId: string;
+   private readonly clientSecret: string;
+   private readonly audience: string;
+
+   public constructor(
+      authority: string, clientId: string, clientSecret: string, audience: string
+   ) {
+      this.authority = authority;
+      this.clientId = clientId;
+      this.clientSecret = clientSecret;
+      this.audience = audience;
+   }
+
+   public async provide(session: Session): Promise<OAuth2Token> {
+      // return access token if already requested
+      if (typeof this.token !== "undefined") {
+         return this.token;
+      }
+
+      try {
+         // Request an access token from the Auth0 authorization provider:
+         let auth: AuthenticationClient = new AuthenticationClient({
+            domain: this.authority,
+            clientId: this.clientId,
+            clientSecret: this.clientSecret
+         });
+
+         let token: TokenResponse = await auth.clientCredentialsGrant({
+            audience: this.audience
+         })
+
+         // Create and return the OAuth2 access Token.
+         this.token = new OAuth2Token(token.access_token);
+      } catch (e: any) {
+         // Occurring exceptions can and should be wrapped as AuthResultExceptions. 
+         throw new AuthResultException(e);
+      }
+
+      return this.token;
+   }
+
+   refresh(session: Session): Promise<OAuth2Token> {
+      // Refresh implementation
+   };
+}
+```
+
+### usage
+```typescript
+// ...
+let session: RestSession<RestDocument> = await SessionFactory.createInstance(
+   new SessionContext(WebServiceProtocol.REST, testServer.getServer(ServerType.LOCAL)),
+   new Auth0Provider(
+      "URL of the authority to request authorization from.",
+      "The ID of the client to authorize",
+      "The client secret",
+      "The Audience to aquire the token for."
+   )
+);
+```
+
 Neither the webPDF server nor the wsclient library automatically refresh such access tokens and your implementation of OAuth2Provider is also required to recognize the necessity and provide the means to do this.
