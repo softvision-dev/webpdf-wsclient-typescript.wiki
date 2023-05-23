@@ -11,7 +11,7 @@ let certificate: Buffer = fs.readFileSync("./someCertificateFile");
 // Select the private key in PEM format
 let privateKey: Buffer = fs.readFileSync("./someKeyFile");
 // PEM allows the option of private keys being encrypted. Encrypted keys will be decrypted with a passphrase
-String passphrase= "passphrase";
+let passphrase: string = "passphrase";
 
 // The AgentOptions provide a set of options, that allow to specify the trusted CA certificates, the used security protocol, etc.
 let options: AgentOptions = {
