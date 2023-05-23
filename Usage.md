@@ -14,7 +14,7 @@ authProvider: AuthProvider = new AnonymousAuthProvider();
 try {
    // Prepare the session by selecting the webPDF REST interface
    // Be aware: The session should be closed at the end, which will cause the logout and termination of the session.
-   let session: RestSession<RestDocument> = SessionFactory.createInstance(sessionContext, authProvider);
+   let session: RestSession<RestDocument> = await SessionFactory.createInstance(sessionContext, authProvider);
    // Prepare a webservice call for a webPDF webservice (CONVERTER in this example)
    let webService: ConverterWebService<RestDocument> = session.createInstance(session, WebServiceTypes.CONVERTER);
 
@@ -57,7 +57,7 @@ unparameterized "process" method to execute it:
 ```typescript
 // ...
 try {
-   let session: RestSession<RestDocument> = SessionFactory.createInstance(sessionContext, authProvider);
+   let session: RestSession<RestDocument> = await SessionFactory.createInstance(sessionContext, authProvider);
    let webService: UrlConverterWebService<RestDocument> = session.createWebServiceInstance(WebServiceTypes.URLCONVERTER);
    // ...
    let resultDocument: RestDocument | undefined = await webService.process();
