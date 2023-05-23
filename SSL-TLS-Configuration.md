@@ -13,7 +13,7 @@ let privateKey: Buffer = fs.readFileSync("./someKeyFile");
 // PEM allows the option of private keys being encrypted. Encrypted keys will be decrypted with a passphrase
 String passphrase= "passphrase";
 
-// The [AgentOptions](https://microsoft.github.io/PowerBI-JavaScript/interfaces/_node_modules__types_node_https_d_._https_.agentoptions.html) provides a set of options, that allow to specify the trusted CA certificates, the used security protocol, etc.
+// The AgentOptions provide a set of options, that allow to specify the trusted CA certificates, the used security protocol, etc.
 let options: AgentOptions = {
    secureProtocol: tlsProtocol,
    cert: certificate,
