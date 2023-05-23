@@ -2,7 +2,7 @@
 _"ResultException"s_ are the common, generic base type for all exceptions thrown by the wsclient. If you don´t require a more detailed error handling, it is sufficient to handle all _"ResultException"s_ in a common catch:
 ```typescript
 try {   
-   let session: RestSession<RestDocument> = SessionFactory.createInstance(sessionContext, authProvider);
+   let session: RestSession<RestDocument> = await SessionFactory.createInstance(sessionContext, authProvider);
    ...
 } catch (error) {
    let resultException: ResultException = error;
