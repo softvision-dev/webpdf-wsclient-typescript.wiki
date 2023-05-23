@@ -8,7 +8,7 @@ The usage is identical for REST and SOAP - hence only REST usage examples shall 
 
 Simplified the following examples both implement the wsclient interface [OAuth2Provider](https://github.com/softvision-dev/webpdf-wsclient-typescript/blob/main/src/main/typescript/session/auth/OAuth2Provider.ts) and pass an instance of such an AuthProvider to:
 ```typescript
-SessionFactory.createInstance(sessionContext, authProvider)
+await SessionFactory.createInstance(sessionContext, authProvider);
 ```
 
 ## Azure AD - using the [@azure/msal-node](https://www.npmjs.com/package/@azure/msal-node) library
