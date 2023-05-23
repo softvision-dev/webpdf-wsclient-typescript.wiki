@@ -20,7 +20,6 @@ let options: AgentOptions = {
    key: privateKey,
    passphrase: keystorePassword
 };
-TLSContext tlsContext = new TLSContext(tlsProtocol, allowSelfSigned, keystore, keystorePassword);
 
 // The SessionContext allows to set advanced options via setters.
 // Make sure, that the provided port (in this example port 8443) actually has been set up as a secure HTTPS port for
