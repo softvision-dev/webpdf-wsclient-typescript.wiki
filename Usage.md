@@ -66,4 +66,4 @@ try {
 ```
 
 ### Further usage examples
-You can find further examples [here](https://github.com/softvision-dev/webpdf-wsclient-typescript/tree/main/examples/typescript).
+You can find further examples [here](https://github.com/softvision-dev/webpdf-wsclient-typescript/tree/main/examples).
