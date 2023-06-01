@@ -10,9 +10,8 @@ This library is build with the [IntelliJ IDEA IDE](https://www.jetbrains.com/ide
 ### Docker
 This project uses [docker](https://www.docker.com/) as build and testing environment tool. If you simply want to use the build scripts and tests without adding additional tools manually you should have a locally installed docker instance running and added to your path.
 
-You can find further instructions on how to install docker:
-for linux: https://docs.docker.com/desktop/install/linux-install/
-and for windows: https://docs.docker.com/desktop/install/windows-install/
+You can find further instructions here on how to install docker for [linux](https://docs.docker.com/desktop/install/linux-install/)
+and for [windows](https://docs.docker.com/desktop/install/windows-install/)
 
 ### yarn
 This project uses [yarn](https://yarnpkg.com) as it's build management tool. 
