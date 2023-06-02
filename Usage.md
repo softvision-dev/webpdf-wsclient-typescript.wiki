@@ -29,7 +29,7 @@ try {
    webService.setOperationParameters(
       Converter.fromJson({
          pages: "1-4",
-         embedFonts: true
+         embedFonts: true,
          pdfa: {
             convert: {
                level: PdfaLevel._3b,
