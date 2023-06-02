@@ -47,7 +47,7 @@ try {
    fs.writeFileSync("./result/converter_rest.pdf", downloadedFile);
 
    await session.close();
-} catch (ResultException ex) {
+} catch (ex) {
    // Handle the exception as you see fit.
 }
 ```
